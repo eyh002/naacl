@@ -1,0 +1,5 @@
+# Colab already ships torch; these make sure the rest is recent enough.
+transformers>=4.50,<5   # Gemma 3 support; Ma et al.'s loader handles 4.50-4.x
+accelerate>=0.34        # device_map="auto"
+huggingface_hub>=0.25
+safetensors>=0.4
